@@ -1,0 +1,4 @@
+export const KEYS = {
+  EXPENSES: 'EXPENSES_V1',
+  CATEGORIES: 'CATEGORIES_V1'
+};
